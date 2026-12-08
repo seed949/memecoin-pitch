@@ -6,7 +6,7 @@
 
 One memecoin plus one funny pitch line:
 
-> FOMO ($FOMO): buy the top, sell the bottom, blame the dev, repeat — the only coin whose whitepaper is a screenshot of a green candle.
+> Moonwick ($MOWK): buy the top, sell the bottom, blame the dev, repeat — the only coin whose whitepaper is a screenshot of a green candle.
 
 The program writes exactly that line to `/output/entry.txt`.
 
