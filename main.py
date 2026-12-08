@@ -2,7 +2,7 @@
 """Write the one-line memecoin pitch: one memecoin plus one funny pitch line."""
 import os
 
-SENTENCE = "FOMO ($FOMO): buy the top, sell the bottom, blame the dev, repeat — the only coin whose whitepaper is a screenshot of a green candle."
+SENTENCE = "Moonwick ($MOWK): buy the top, sell the bottom, blame the dev, repeat — the only coin whose whitepaper is a screenshot of a green candle."
 
 # The entry is the sentence itself, written exactly, with no trailing newline.
 
